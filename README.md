@@ -1,4 +1,4 @@
-# 💖💖💖 ARIYAN BOT 💖💖💖
+# 💖💖💖 LIMON BOT 💖💖💖
 # 🔥🔥 FREE FIRE AUTOMATION BOT 🔥🔥
 
 <p align="center">
@@ -9,7 +9,7 @@
 
 ---
 
-# 🌸 Welcome To ARIYAN BOT 🌸
+# 🌸 Welcome To LIMON BOT 🌸
 
 > 💎 Cute Design  
 > ⚡ Super Fast  
